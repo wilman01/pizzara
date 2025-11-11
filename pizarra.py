@@ -40,26 +40,26 @@ class ControlPanel:
         frame_visualizacion = tk.Frame(self.frame_controles, bg="lightgray")
         frame_visualizacion.pack(pady=5)
 
-        self.btn_maximizar = tk.Button(frame_visualizacion, text="🖥️ Full Screen", command=self.app.maximizar_pizarra, font=("Arial", 12, "bold"), fg="blue")
+        self.btn_maximizar = tk.Button(frame_visualizacion, text="🖥️ Full Screen", command=self.app.maximizar_pizarra, font=("Branding-black", 12, "bold"), fg="blue")
         self.btn_maximizar.pack(side=tk.LEFT, padx=5)
         
-        self.btn_cerrar = tk.Button(frame_visualizacion, text="❌ Cerrar Pizarra", command=self.cerrar_pizarra, font=("Arial", 12, "bold"), fg="red")
+        self.btn_cerrar = tk.Button(frame_visualizacion, text="❌ Cerrar Pizarra", command=self.cerrar_pizarra, font=("Branding-black", 12, "bold"), fg="red")
         self.btn_cerrar.pack(side=tk.RIGHT, padx=5)
         
         # --- Fila 2: Control de Tiempo y Periodo ---
         frame_tiempo = tk.Frame(self.frame_controles, bg="lightgray")
         frame_tiempo.pack(pady=5)
         
-        self.btn_iniciar = tk.Button(frame_tiempo, text="▶️ Iniciar", command=self.app.iniciar_tiempo, font=("Arial", 12))
+        self.btn_iniciar = tk.Button(frame_tiempo, text="▶️ Iniciar", command=self.app.iniciar_tiempo, font=("Branding-black", 12))
         self.btn_iniciar.pack(side=tk.LEFT, padx=5)
-        self.btn_pausar = tk.Button(frame_tiempo, text="⏸️ Pausar", command=self.app.pausar_tiempo, state=tk.DISABLED, font=("Arial", 12))
+        self.btn_pausar = tk.Button(frame_tiempo, text="⏸️ Pausar", command=self.app.pausar_tiempo, state=tk.DISABLED, font=("Branding-black", 12))
         self.btn_pausar.pack(side=tk.LEFT, padx=5)
         
         # Se ha renombrado el comando a avanzar_periodo y el texto del botón
-        self.btn_siguiente_periodo = tk.Button(frame_tiempo, text="Siguiente Periodo", command=self.app.avanzar_periodo, state=tk.DISABLED, font=("Arial", 12))
+        self.btn_siguiente_periodo = tk.Button(frame_tiempo, text="Siguiente Periodo", command=self.app.avanzar_periodo, state=tk.DISABLED, font=("Branding-black", 12))
         self.btn_siguiente_periodo.pack(side=tk.LEFT, padx=5)
         
-        self.btn_reiniciar_periodo = tk.Button(frame_tiempo, text="Reiniciar", command=self.app.reiniciar_periodo, font=("Arial", 12))
+        self.btn_reiniciar_periodo = tk.Button(frame_tiempo, text="Reiniciar", command=self.app.reiniciar_periodo, font=("Branding-black", 12))
         self.btn_reiniciar_periodo.pack(side=tk.LEFT, padx=5)
         
         # --- Fila 3: Control de Marcador ---
@@ -67,20 +67,20 @@ class ControlPanel:
         frame_marcador.pack(pady=10)
         
         # Local
-        tk.Label(frame_marcador, text="Local", bg="lightgray", font=("Arial", 10, "bold")).pack(side=tk.LEFT, padx=10)
-        self.btn_gol_local = tk.Button(frame_marcador, text="+1", command=self.app.sumar_gol_local, font=("Arial", 12))
+        tk.Label(frame_marcador, text="Local", bg="lightgray", font=("Branding-black", 10, "bold")).pack(side=tk.LEFT, padx=10)
+        self.btn_gol_local = tk.Button(frame_marcador, text="+1", command=self.app.sumar_gol_local, font=("Branding-black", 12))
         self.btn_gol_local.pack(side=tk.LEFT)
-        self.btn_restar_local = tk.Button(frame_marcador, text="-1", command=self.app.restar_gol_local, font=("Arial", 12))
+        self.btn_restar_local = tk.Button(frame_marcador, text="-1", command=self.app.restar_gol_local, font=("Branding-black", 12))
         self.btn_restar_local.pack(side=tk.LEFT)
         
         # Separador
-        tk.Label(frame_marcador, text=" | ", bg="lightgray", font=("Arial", 14, "bold")).pack(side=tk.LEFT, padx=10)
+        tk.Label(frame_marcador, text=" | ", bg="lightgray", font=("Branding-black", 14, "bold")).pack(side=tk.LEFT, padx=10)
 
         # Visita
-        tk.Label(frame_marcador, text="Visita", bg="lightgray", font=("Arial", 10, "bold")).pack(side=tk.LEFT, padx=10)
-        self.btn_gol_visita = tk.Button(frame_marcador, text="+1", command=self.app.sumar_gol_visita, font=("Arial", 12))
+        tk.Label(frame_marcador, text="Visita", bg="lightgray", font=("Branding-black", 10, "bold")).pack(side=tk.LEFT, padx=10)
+        self.btn_gol_visita = tk.Button(frame_marcador, text="+1", command=self.app.sumar_gol_visita, font=("Branding-black", 12))
         self.btn_gol_visita.pack(side=tk.LEFT)
-        self.btn_restar_visita = tk.Button(frame_marcador, text="-1", command=self.app.restar_gol_visita, font=("Arial", 12))
+        self.btn_restar_visita = tk.Button(frame_marcador, text="-1", command=self.app.restar_gol_visita, font=("Branding-black", 12))
         self.btn_restar_visita.pack(side=tk.LEFT)
 
         # --- Fila 4: Reinicio de Juego Completo (Nueva Función) ---
@@ -90,7 +90,7 @@ class ControlPanel:
         self.btn_reiniciar_juego = tk.Button(frame_reinicio_total, 
                                             text="🔄 Reiniciar Juego Completo", 
                                             command=self.app.reiniciar_juego, 
-                                            font=("Arial", 12, "bold"), 
+                                            font=("Branding-black", 12, "bold"), 
                                             bg="#ffcccc", # Color de fondo suave
                                             fg="black")
         self.btn_reiniciar_juego.pack(side=tk.LEFT, padx=5)
